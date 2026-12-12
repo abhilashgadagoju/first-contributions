@@ -1,4 +1,6 @@
-
+Added Service classes
+Added Repo classes
+Added Controller classes
 - [Dollcy Jain](https://github.com/Dollcy-Jain) - This is my first contribution!!
 - [Abhijith K S](https://github.com/iabhijithks) - Not my first PR, but wanted to add my name to the contributors' list!
 - [Abhiram Kosuru](https://github.com/abhiram274) - Be kind, Curious, Explore.
